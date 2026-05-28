@@ -1,0 +1,25 @@
+{
+  "name": "mesto-ad",
+  "version": "1.0.0",
+  "description": "Стартовый набор для выполнения проектной работы Место",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blezer21/mesto-ad.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/blezer21/mesto-ad/issues"
+  },
+  "homepage": "https://github.com/blezer21/mesto-ad#readme",
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
